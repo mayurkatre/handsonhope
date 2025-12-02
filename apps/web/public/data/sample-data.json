@@ -1,0 +1,221 @@
+{
+  "orphans": [
+    {
+      "id": "ORPH001",
+      "firstName": "Emma",
+      "lastName": "Johnson",
+      "ageBracket": "6-10",
+      "gender": "female",
+      "story": "Emma is a bright 8-year-old who loves to draw and dream about becoming an artist. She's been with us for 2 years and has shown remarkable improvement in her confidence and creativity.",
+      "interests": ["Art", "Reading", "Dancing"],
+      "currentNeeds": [
+        "Art supplies for creative development",
+        "School uniform for the upcoming term",
+        "Winter clothing and shoes"
+      ],
+      "needsTags": ["Education", "Clothing"]
+    },
+    {
+      "id": "ORPH002",
+      "firstName": "Michael",
+      "lastName": "Williams",
+      "ageBracket": "11-15",
+      "gender": "male",
+      "story": "Michael is a 13-year-old with a passion for science and mathematics. He dreams of becoming an engineer one day. Despite facing challenges early in life, he maintains excellent grades and helps tutor younger children.",
+      "interests": ["Science", "Mathematics", "Football"],
+      "currentNeeds": [
+        "Advanced science textbooks",
+        "Football boots and equipment",
+        "Tutoring materials for younger students"
+      ],
+      "needsTags": ["Education", "Sports"]
+    },
+    {
+      "id": "ORPH003",
+      "firstName": "Sophia",
+      "lastName": "Brown",
+      "ageBracket": "0-5",
+      "gender": "female",
+      "story": "Sophia is a sweet 4-year-old who recently joined our center. She's learning to speak and takes great joy in playing with other children. Her infectious laughter brings happiness to everyone around her.",
+      "interests": ["Playing", "Singing", "Blocks"],
+      "currentNeeds": [
+        "Age-appropriate toys for development",
+        "Nutritious baby formula",
+        "Early childhood education books"
+      ],
+      "needsTags": ["Nutrition", "Education"]
+    },
+    {
+      "id": "ORPH004",
+      "firstName": "James",
+      "lastName": "Davis",
+      "ageBracket": "16-18",
+      "gender": "male",
+      "story": "James is 17 and preparing for his final exams. He's determined to pursue higher education and become a teacher. He mentors younger children and shows great leadership qualities.",
+      "interests": ["Teaching", "Literature", "Chess"],
+      "currentNeeds": [
+        "University application fees",
+        "Study materials for final exams",
+        "Professional clothing for interviews"
+      ],
+      "needsTags": ["Education", "Clothing"]
+    }
+  ],
+  "needs": [
+    {
+      "id": "NEED001",
+      "title": "Art Supplies for Creative Development",
+      "description": "High-quality art supplies including paints, brushes, canvases, and sketchbooks to nurture artistic talents among our children.",
+      "category": "Education",
+      "targetAmount": 500,
+      "currentAmount": 250,
+      "urgency": "high",
+      "deadline": "2025-12-31",
+      "createdAt": "2025-11-01"
+    },
+    {
+      "id": "NEED002",
+      "title": "Medical Equipment for Health Center",
+      "description": "Essential medical equipment including thermometers, blood pressure monitors, and first aid supplies to improve our healthcare services.",
+      "category": "Healthcare",
+      "targetAmount": 2000,
+      "currentAmount": 800,
+      "urgency": "high",
+      "deadline": "2025-12-15",
+      "createdAt": "2025-10-15"
+    },
+    {
+      "id": "NEED003",
+      "title": "Winter Clothing Drive",
+      "description": "Warm winter clothing including jackets, sweaters, gloves, and boots for all children in our care during the cold season.",
+      "category": "Clothing",
+      "targetAmount": 1500,
+      "currentAmount": 300,
+      "urgency": "medium",
+      "deadline": "2026-01-31",
+      "createdAt": "2025-11-10"
+    },
+    {
+      "id": "NEED004",
+      "title": "Educational Scholarships",
+      "description": "Scholarship funds to support higher education for our teenage residents pursuing university degrees.",
+      "category": "Education",
+      "targetAmount": 10000,
+      "currentAmount": 2500,
+      "urgency": "medium",
+      "deadline": "2026-06-30",
+      "createdAt": "2025-09-01"
+    },
+    {
+      "id": "NEED005",
+      "title": "Nutritious Meal Program",
+      "description": "Funding for a comprehensive meal program providing balanced, nutritious meals for all children throughout the year.",
+      "category": "Nutrition",
+      "targetAmount": 5000,
+      "currentAmount": 1200,
+      "urgency": "high",
+      "deadline": "2026-02-28",
+      "createdAt": "2025-11-05"
+    }
+  ],
+  "events": [
+    {
+      "id": "EVENT001",
+      "title": "Holiday Celebration Party",
+      "description": "Annual holiday celebration with gifts, music, and festive activities for all children and staff members.",
+      "date": "2025-12-20",
+      "type": "celebration",
+      "volunteersNeeded": 20,
+      "volunteersRegistered": 8
+    },
+    {
+      "id": "EVENT002",
+      "title": "Community Volunteer Day",
+      "description": "Join us for a day of community service helping with maintenance, gardening, and organizing activities.",
+      "date": "2025-12-10",
+      "type": "volunteer",
+      "volunteersNeeded": 15,
+      "volunteersRegistered": 5
+    },
+    {
+      "id": "EVENT003",
+      "title": "Fundraising Gala",
+      "description": "An elegant evening event to raise funds for our children's education and healthcare needs.",
+      "date": "2026-01-15",
+      "type": "fundraiser",
+      "volunteersNeeded": 25,
+      "volunteersRegistered": 3
+    },
+    {
+      "id": "EVENT004",
+      "title": "Back to School Drive",
+      "description": "Help us prepare children for the new school year with uniforms, supplies, and educational materials.",
+      "date": "2026-02-05",
+      "type": "education",
+      "volunteersNeeded": 12,
+      "volunteersRegistered": 7
+    }
+  ],
+  "donations": [
+    {
+      "id": "DON001",
+      "name": "Sarah Mitchell",
+      "email": "sarah@example.com",
+      "amount": 100,
+      "needId": "NEED001",
+      "message": "Happy to support the children's artistic development!",
+      "recurring": false,
+      "date": "2025-11-15"
+    },
+    {
+      "id": "DON002",
+      "name": "Robert Chen",
+      "email": "robert@example.com",
+      "amount": 500,
+      "needId": "NEED002",
+      "message": "Wishing all the children good health!",
+      "recurring": true,
+      "date": "2025-11-01"
+    }
+  ],
+  "volunteers": [
+    {
+      "id": "VOL001",
+      "name": "Jennifer Adams",
+      "email": "jennifer@example.com",
+      "phone": "(555) 123-4567",
+      "skills": "Teaching, Tutoring",
+      "availability": "Weekends, Evenings",
+      "joinDate": "2025-10-15"
+    },
+    {
+      "id": "VOL002",
+      "name": "David Wilson",
+      "email": "david@example.com",
+      "phone": "(555) 987-6543",
+      "skills": "Gardening, Maintenance",
+      "availability": "Saturday mornings",
+      "joinDate": "2025-11-01"
+    }
+  ],
+  "stats": {
+    "kidsHelped": 47,
+    "fundsRaised": 28450,
+    "activeNeeds": 8,
+    "volunteers": 23
+  },
+  "testimonials": [
+    {
+      "id": "TEST001",
+      "quote": "Hands on Hope gave my daughter the opportunity to pursue her dreams. The support we received was life-changing.",
+      "author": "Maria Rodriguez",
+      "role": "Parent"
+    },
+    {
+      "id": "TEST002",
+      "quote": "Volunteering here has been one of the most rewarding experiences of my life. The impact we make together is incredible.",
+      "author": "Thomas Johnson",
+      "role": "Volunteer"
+    }
+  ]
+}
